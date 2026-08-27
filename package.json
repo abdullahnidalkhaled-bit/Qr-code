@@ -1,0 +1,17 @@
+{
+  "name": "creat-qr-code",
+  "version": "1.0.0",
+  "description": "when user type any URL then creat an image with QR Code!",
+  "license": "ISC",
+  "author": "abdullah",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "inquirer": "^14.0.2",
+    "qr-image": "^3.2.0"
+  }
+}
